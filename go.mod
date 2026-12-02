@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/ancla instead.
 module github.com/xmidt-org/ancla
 
 go 1.27.1
